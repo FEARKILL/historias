@@ -59,6 +59,7 @@ function render(){tabs();const app=document.getElementById("app");
  if(openIdx>=0)return detail(app);
  if(tab==="descripcion"){app.innerHTML=`<div class="card"><h2>¿De qué trata esta página?</h2>
  <p><b>Historias completas</b> es una página para disfrutar historias largas en español, gratis y sin monedas: series <b>Reales</b>, <b>Animadas</b> y <b>Narradas</b>, completas con su final o en curso de más de hora y media, en un solo vídeo continuo o por temporadas. Tocas una historia y se reproduce dentro de la página, sin salir a buscar capítulos sueltos.</p>
+ <p>Es una página <b>gratis</b>, hecha para ayudar a que estas series sean vistas más fácilmente, solo para <b>entretenimiento y disfrute</b> de quienes las miran.</p>
  <p>Esta página solo recopila y enlaza vídeos que ya están publicados en YouTube por sus canales; no subimos ni alojamos ningún vídeo.</p>
  <p>Si eres el dueño de una serie, o formas parte del grupo o canal que la publicó, y no estás de acuerdo con que aparezca en esta página o quieres que sea retirada, ponte en contacto con nosotros en <a href="mailto:vm229070@gmail.com" style="color:#67e8f9">vm229070@gmail.com</a> y la retiraremos.</p>
  <div class="btns"><button class="btn on" onclick="go('reales')">Ver Reales</button><button class="btn" onclick="go('animadas')">Ver Animadas</button><button class="btn" onclick="go('narradas')">Ver Narradas</button></div></div><h2>🆕 Nuevas agregadas</h2>`+grid(STORIES.map((s,i)=>[s,i]).slice(-6).reverse());return}
