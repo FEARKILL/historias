@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Historias completas — en español, gratis y sin monedas</title>
+<title>Historias completas — en español, gratis y sin monedas</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#7c3aed">
 <meta name="description" content="Historias completas en español: reales, animadas y narradas. Vídeo continuo o temporadas, gratis y sin monedas.">
 <style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#06040f;color:#f4f1ff;min-height:100vh;font-size:14px}
 body:before{content:"";position:fixed;inset:0;background:radial-gradient(420px 220px at 10% -5%,rgba(139,92,246,.55),transparent 60%),radial-gradient(420px 220px at 95% 0,rgba(34,211,238,.38),transparent 60%),radial-gradient(420px 240px at 50% 112%,rgba(236,72,153,.34),transparent 60%);pointer-events:none}
@@ -62,7 +62,7 @@ function render(){tabs();const app=document.getElementById("app");
  <p>Es una página <b>gratis</b>, hecha para ayudar a que estas series sean vistas más fácilmente, solo para <b>entretenimiento y disfrute</b> de quienes las miran.</p>
  <p>Esta página solo recopila y enlaza vídeos que ya están publicados en YouTube por sus canales; no subimos ni alojamos ningún vídeo.</p>
  <p>Si eres el dueño de una serie, o formas parte del grupo o canal que la publicó, y no estás de acuerdo con que aparezca en esta página o quieres que sea retirada, ponte en contacto con nosotros en <a href="mailto:vm229070@gmail.com" style="color:#67e8f9">vm229070@gmail.com</a> y la retiraremos.</p>
- <div class="btns"><button class="btn on" onclick="go('reales')">Ver Reales</button><button class="btn" onclick="go('animadas')">Ver Animadas</button><button class="btn" onclick="go('narradas')">Ver Narradas</button></div></div><h2>🆕 Nuevas agregadas</h2>`+grid(STORIES.map((s,i)=>[s,i]).slice(-6).reverse());return}
+ <div class="btns"><button class="btn on" onclick="go('reales')">Ver Reales</button><button class="btn" onclick="go('animadas')">Ver Animadas</button><button class="btn" onclick="go('narradas')">Ver Narradas</button></div></div><div class="btns"><button class="btn" onclick="instalarApp()">📲 Instalar como app</button></div><h2>🆕 Nuevas agregadas</h2>`+grid(STORIES.map((s,i)=>[s,i]).slice(-6).reverse());return}
  if(tab==="favoritos"){const f=favs();app.innerHTML=`<h2>⭐ Favoritos</h2>`+grid(STORIES.map((s,i)=>[s,i]).filter(([s])=>f.includes(s.id)));return}
  if(tab==="buscar"){app.innerHTML=`<input id="q" placeholder="Buscar título o género…" value="${esc(query)}" oninput="query=this.value;renderList()"><div style="height:12px"></div><div id="list"></div>`;renderList();const q=document.getElementById("q");q.focus();q.setSelectionRange(q.value.length,q.value.length);return}
  const list=STORIES.map((s,i)=>[s,i]).filter(([s])=>s.kind===tab&&(genre==="todas"||s.genre===genre));
@@ -79,4 +79,4 @@ function detail(app){const s=STORIES[openIdx];const vid=s.seasons?s.seasons[seas
  <p class="note">Se reproduce aquí dentro. Si va lento, baja la calidad en el reproductor (⚙️) a 360p o 240p.</p>`;fetch("https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v="+vid+"&format=json").then(r=>r.json()).then(d=>{const a=document.getElementById("apoyarCreador");if(a&&d.author_url)a.href=d.author_url}).catch(()=>{})};let __ytT=setInterval(()=>{const f=document.getElementById("ytplayer");if(!f){clearInterval(__ytT);return}try{f.contentWindow.postMessage(JSON.stringify({event:"listening",id:"ytplayer"}),"*")}catch(e){}},2000);window.onmessage=e=>{try{const d=typeof e.data==="string"?JSON.parse(e.data):e.data;if(d&&d.info&&typeof d.info.currentTime==="number"&&d.info.currentTime>5)localStorage.setItem("pos-"+vid,Math.floor(d.info.currentTime))}catch(_){}}
 function toggleFav(){const s=STORIES[openIdx];let f=favs();f=f.includes(s.id)?f.filter(x=>x!==s.id):[...f,s.id];setFavs(f);render()}
 render();
-</script></body></html>
+</script><script>let __bp=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();__bp=e});if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});function instalarApp(){if(__bp){__bp.prompt()}else{alert("Para instalarla: toca el menú ⋮ del navegador y elige «Instalar aplicación» o «Agregar a pantalla de inicio».")}}</script></body></html>
