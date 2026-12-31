@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Historias completas — en español, gratis y sin monedas</title>
+<meta name="description" content="Historias completas en español: reales, animadas y narradas. Vídeo continuo o temporadas, gratis y sin monedas.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#070512;color:#f4f1ff;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 300px at 15% -5%,rgba(139,92,246,.45),transparent 60%),radial-gradient(600px 300px at 90% 0,rgba(34,211,238,.32),transparent 60%),radial-gradient(500px 300px at 50% 110%,rgba(236,72,153,.28),transparent 60%);pointer-events:none}
+header{position:sticky;top:0;z-index:20;background:rgba(10,6,26,.88);backdrop-filter:blur(12px);padding:14px 14px 8px;border-bottom:1px solid rgba(167,139,250,.35)}
+h1{margin:0;font-size:1.45rem;background:linear-gradient(90deg,#c4b5fd,#22d3ee,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#bdb4e6;font-size:.85rem;margin-top:2px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px 2px 4px;scrollbar-width:none}
+nav button,.chip{flex:0 0 auto;border:1px solid rgba(167,139,250,.5);background:rgba(255,255,255,.06);color:#e9e4ff;border-radius:999px;padding:8px 14px;font-size:.92rem;cursor:pointer}
+nav button.on{background:linear-gradient(90deg,#7c3aed,#db2777);border-color:transparent;color:#fff;font-weight:700}
+main{position:relative;max-width:1100px;margin:auto;padding:14px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(167,139,250,.35);border-radius:18px;padding:18px;line-height:1.55}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+.chip.on{background:#0891b2;color:#fff;border-color:transparent;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:560px){.grid{gap:7px}}
+.item{background:rgba(255,255,255,.05);border:1px solid rgba(167,139,250,.3);border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;color:inherit;padding:0;font:inherit}
+.item img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#1b1438}
+.item .b{padding:8px}
+.badge{display:inline-block;font-size:.68rem;font-weight:800;border-radius:999px;padding:2px 8px;margin-bottom:5px}
+.ok{background:#065f46;color:#a7f3d0}.curso{background:#7c2d12;color:#fed7aa}
+.dur{font-size:.72rem;color:#a5f3fc;margin-left:4px}
+.t{font-size:.82rem;font-weight:650;line-height:1.3;overflow-wrap:anywhere}
+.empty{color:#bdb4e6;padding:26px 6px;text-align:center}
+input{width:100%;padding:13px 16px;border-radius:999px;border:1px solid rgba(167,139,250,.5);background:rgba(255,255,255,.07);color:#fff;font-size:1rem}
+.player{aspect-ratio:16/9;background:#000;border-radius:16px;overflow:hidden}
+.player iframe{width:100%;height:100%;border:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.meta span{border:1px solid rgba(34,211,238,.5);border-radius:999px;padding:4px 11px;font-size:.8rem}
+h2{line-height:1.3;overflow-wrap:anywhere}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.btn{border:1px solid rgba(167,139,250,.55);background:rgba(255,255,255,.07);color:#fff;border-radius:999px;padding:10px 16px;font-size:.95rem;cursor:pointer}
+.btn.on{background:linear-gradient(90deg,#7c3aed,#db2777);border-color:transparent;font-weight:700}
+.note{color:#bdb4e6;font-size:.88rem}
+footer{position:relative;text-align:center;color:#8f86bd;padding:26px;font-size:.82rem}
+</style></head><body>
+<header><h1>Historias completas</h1><div class="sub">En español · gratis · sin monedas</div>
+<nav id="tabs"></nav></header>
+<main id="app"></main>
+<footer>Historias completas — se ven dentro de la página, sin monedas ni esperas.</footer>
+<script>
+const STORIES=[{"kind": "reales", "genre": "sistema", "status": "completa", "dur": "2:01:11", "title": "[ES DUB]Me dejaron por pobre, el sistema me obliga a elegir solo la opción B", "id": "-YXM1Akd6UE", "desc": "Lo dejaron por pobre y el sistema lo obliga a elegir solo la opción B: cada elección lo hace más fuerte y cambia su destino.", "lang": "Audio en español"}, {"kind": "reales", "genre": "sistema", "status": "completa", "dur": "2:17:38", "title": "[ES DUB]¡6 años con sistema de vida, todas sus ex lo buscan y se arma el caos!", "id": "wtUFVKhgLkM", "desc": "Tras 6 años con el sistema de vida, todas sus ex lo buscan y se arma el caos.", "lang": "Audio en español"}, {"kind": "reales", "genre": "sistema", "status": "completa", "dur": "2:19:49", "title": "【Versión completa】Transmigra como hijo débil, sistema registro le da cultivo ocultando núcleo", "id": "FcQ6YFc45ag", "desc": "Transmigra como el hijo débil y el sistema de registro le da cultivo ocultando su núcleo.", "lang": "Audio en español"}, {"kind": "reales", "genre": "venganza", "status": "completa", "dur": "2:25:31", "title": "【ES DUB】Renací Para Vengarme: Rechacé A Mi Prometida Traidora Y Elegí A Mi Rival", "id": "4sHAnRhyixs", "desc": "Renace para vengarse: rechaza a su prometida traidora y elige a su rival.", "lang": "Audio en español"}, {"kind": "reales", "genre": "romance", "status": "completa", "dur": "1:51:44", "title": "【ES DUB】💥¡Reencarné y elegí al villano! Cambié a mi novio infiel por su mayor enemigo.", "id": "RHYStlvfoyU", "desc": "Reencarna y elige al villano: cambia a su novio infiel por su mayor enemigo.", "lang": "Audio en español"}, {"kind": "reales", "genre": "venganza", "status": "completa", "dur": "2:02:54", "title": "【ES Dub | FULL】Mi Mejor Amiga Arruinó Mi Vida Esta Vez No！", "id": "JSPC22p2FOk", "desc": "Su mejor amiga arruinó su vida; esta vez no se dejará y cobrará venganza.", "lang": "Audio en español"}, {"kind": "reales", "genre": "tribu", "status": "en_curso", "dur": "8:22:58", "title": "¿Inútil en tribu bestia? ¡Creó fuego y las dominó! (6 temporadas)", "id": "S_MtZLoo38k", "desc": "Un humano débil llega a una tribu de chicas bestia: crea fuego, trampas, pólvora y armas, y levanta su clan temporada a temporada.", "lang": "Audio en español", "seasons": [["Temporada 1", "1:44:09", "S_MtZLoo38k"], ["Temporada 2", "1:36:10", "iwjvkwgm85k"], ["Temporada 3", "1:30:34", "gOJmdhj7WDE"], ["Temporada 4", "1:37:36", "6pfPmOJvQ34"], ["Temporada 5", "1:00:17", "PVjCClgFuis"], ["Temporada 6", "54:12", "VviQTrrm2f0"]]}, {"kind": "animadas", "genre": "sistema", "status": "completa", "dur": "2:44:12", "title": "【FULL】 ¿Apocalipsis Zombie? ¡Mi Sistema Me Dio Vidas Infinitas y un Refugio Lleno de Comida!", "id": "PNuEzBCgw18", "desc": "En el apocalipsis zombi su sistema le da vidas infinitas y un refugio lleno de comida.", "lang": "Audio en español"}, {"kind": "animadas", "genre": "sistema", "status": "completa", "dur": "2:06:17", "title": "【LLENO】¡En lugar de cambiar de clase... él se convirtió en el Altar de Cambio de Clase!", "id": "2BPSbXDncxg", "desc": "En lugar de cambiar de clase, él mismo se convierte en el Altar de Cambio de Clase.", "lang": "Audio en español"}, {"kind": "animadas", "genre": "tribu", "status": "en_curso", "dur": "2:02:08", "title": "🌍Episodios Completos! ¡Oh No! Estoy Rodeado de Chicas Bestia! Misterios del Mundo Descubiertos", "id": "t81HaDm-lz0", "desc": "Despierta rodeado de chicas bestia y descubre los misterios de ese mundo primitivo.", "lang": "Audio en español"}, {"kind": "animadas", "genre": "sistema", "status": "en_curso", "dur": "2:20:49", "title": "🐉Bestias Antiguas Invaden 🔥 ¡Con Generales Divinos, Dominaré el Mundo!", "id": "bxQXXHMQx78", "desc": "Bestias antiguas invaden y con sus generales divinos busca dominar el mundo.", "lang": "Audio en español"}, {"kind": "animadas", "genre": "romance", "status": "en_curso", "dur": "4:30:21", "title": "Es OBLIGADO a CASARSE CON SU JEFA FRÍA para salvar la empresa (PARTE 1-8)", "id": "77V_qV76-qM", "desc": "Lo obligan a casarse con su jefa fría para salvar la empresa.", "lang": "Audio en español"}, {"kind": "narradas", "genre": "romance", "status": "completa", "dur": "9:35:14", "title": "𒆜 𝐂𝐎𝐌𝐏𝐋𝐄𝐓𝐀 | Aceptó el divorcio con una condición... | La Emperatriz Divorciada", "id": "dqfHKJKdYE4", "desc": "La emperatriz acepta el divorcio con una condición y cambia su destino.", "lang": "Audio en español"}, {"kind": "narradas", "genre": "venganza", "status": "completa", "dur": "3:22:08", "title": "𒆜 COMPLETA | Su esposo amaba a su hermana… y volvió al pasado para| LA VENGANZA MATRIMONIAL PERFECTA", "id": "K1wjIExE_0c", "desc": "Su esposo amaba a su hermana; vuelve al pasado para su venganza matrimonial perfecta.", "lang": "Audio en español"}, {"kind": "narradas", "genre": "romance", "status": "completa", "dur": "6:45:09", "title": "[Completa] El Duque Fingió Casarse con una Loca de los Barrios Bajos Sin Saber Quién Era!", "id": "QpetUQZ5j5o", "desc": "El duque finge casarse con una loca de los barrios bajos sin saber quién era en realidad.", "lang": "Audio en español"}, {"kind": "narradas", "genre": "sistema", "status": "completa", "dur": "9:34:51", "title": "(Completado) Un Manhwa Tranquilo De Cocina Con El Sistema De Chef Del Prota – Recaps de Manhwa", "id": "_KJ6r8LEjB0", "desc": "Un manhwa tranquilo de cocina con el sistema de chef del protagonista.", "lang": "Subtítulos en español"}, {"kind": "narradas", "genre": "romance", "status": "completa", "dur": "3:58:10", "title": "𒆜 𝐂𝐎𝐌𝐏𝐋𝐄𝐓𝐀 | Murió y reencarnó en la villana más odiada | ATRAPADA EN UNA TELENOVELA", "id": "uEgdNqk2qxg", "desc": "Muere y reencarna en la villana más odiada, atrapada en una telenovela.", "lang": "Audio en español"}, {"kind": "narradas", "genre": "apocaliptica", "status": "completa", "dur": "9:56:16", "title": "El Apocalipsis Zombi Más Despiadado | Historia Completa", "id": "3SCpDWuWOOU", "desc": "El apocalipsis zombi más despiadado, historia completa narrada.", "lang": "Audio en español"}];
+const TABS=[["descripcion","Descripción"],["reales","Reales"],["animadas","Animadas"],["narradas","Narradas"],["favoritos","Favoritos"],["buscar","Buscar"]];
+const GENRES=[["todas","Todas"],["sistema","Sistema"],["fantasia","Fantasía"],["romance","Romance"],["venganza","Venganza y poder"],["apocaliptica","Apocalíptica"],["futurista","Futurista"],["tribu","Tribu y desarrollo"]];
+const GL=Object.fromEntries(GENRES);
+let tab="descripcion",genre="todas",query="",openIdx=-1,season=0;
+const favs=()=>JSON.parse(localStorage.getItem("hc-favs")||"[]");
+const setFavs=f=>localStorage.setItem("hc-favs",JSON.stringify(f));
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function tabs(){document.getElementById("tabs").innerHTML=TABS.map(([k,l])=>`<button class="${tab===k?'on':''}" onclick="go('${k}')">${l}</button>`).join("")}
+function go(k){tab=k;genre="todas";openIdx=-1;render();scrollTo(0,0)}
+function card(s,i){return `<button class="item" onclick="openStory(${i})"><img loading="lazy" src="https://i.ytimg.com/vi/${s.id}/hq720.jpg" alt=""><div class="b"><span class="badge ${s.status==='completa'?'ok':'curso'}">${s.status==='completa'?'✓ Completa':'En curso · incompleta'}</span><span class="dur">${s.dur}</span><div class="t">${esc(s.title)}</div></div></button>`}
+function grid(list){return list.length?`<div class="grid">${list.map(([s,i])=>card(s,i)).join("")}</div>`:`<div class="empty">Todavía no hay historias aquí. Vuelve pronto: se añaden nuevas.</div>`}
+function render(){tabs();const app=document.getElementById("app");
+ if(openIdx>=0)return detail(app);
+ if(tab==="descripcion"){app.innerHTML=`<div class="card"><h2>¿De qué trata esta página?</h2>
+ <p>Aquí recopilamos <b>historias en español</b> para verlas completas y sin interrupciones: <b>Reales</b> con personajes estilo chino o americano, <b>Animadas</b> estilo manhwa y <b>Narradas</b> con una voz contando la historia sobre imágenes.</p>
+ <p>Entran historias <b>completas con final hecho</b> y también historias largas <b>en curso de más de 1 hora y media</b>, marcadas como «En curso · incompleta» para que no las confundas. Cada historia es un <b>vídeo continuo</b> o va por <b>temporadas completas</b>, nunca capítulos cortitos sueltos.</p>
+ <p>Todo <b>gratis, sin monedas</b> y sin esperas: tocas una historia y se reproduce <b>dentro de la página</b>. Dentro de Reales, Animadas y Narradas puedes filtrar por género: Sistema, Fantasía, Romance, Venganza y poder, Apocalíptica, Futurista y Tribu y desarrollo.</p>
+ <div class="btns"><button class="btn on" onclick="go('reales')">Ver Reales</button><button class="btn" onclick="go('animadas')">Ver Animadas</button><button class="btn" onclick="go('narradas')">Ver Narradas</button></div></div>`;return}
+ if(tab==="favoritos"){const f=favs();app.innerHTML=`<h2>⭐ Favoritos</h2>`+grid(STORIES.map((s,i)=>[s,i]).filter(([s])=>f.includes(s.id)));return}
+ if(tab==="buscar"){app.innerHTML=`<input id="q" placeholder="Buscar título o género…" value="${esc(query)}" oninput="query=this.value;renderList()"><div style="height:12px"></div><div id="list"></div>`;renderList();const q=document.getElementById("q");q.focus();q.setSelectionRange(q.value.length,q.value.length);return}
+ const list=STORIES.map((s,i)=>[s,i]).filter(([s])=>s.kind===tab&&(genre==="todas"||s.genre===genre));
+ app.innerHTML=`<div class="chips">${GENRES.map(([k,l])=>`<button class="chip ${genre===k?'on':''}" onclick="genre='${k}';render()">${l}</button>`).join("")}</div>`+grid(list)}
+function renderList(){const q=query.toLowerCase();const list=STORIES.map((s,i)=>[s,i]).filter(([s])=>!q||s.title.toLowerCase().includes(q)||(GL[s.genre]||"").toLowerCase().includes(q));document.getElementById("list").innerHTML=grid(list)}
+function openStory(i){openIdx=i;season=0;render();scrollTo(0,0)}
+function detail(app){const s=STORIES[openIdx];const vid=s.seasons?s.seasons[season][2]:s.id;const f=favs();const isFav=f.includes(s.id);
+ app.innerHTML=`<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?rel=0" title="${esc(s.title)}" allow="accelerometer;autoplay;encrypted-media;picture-in-picture" allowfullscreen></iframe></div>
+ <div class="meta"><span>${GL[s.genre]||s.genre}</span><span>${s.status==='completa'?'✓ Completa':'En curso · incompleta'}</span><span>${s.lang}</span><span>⏱ ${s.dur}</span></div>
+ <h2>${esc(s.title)}</h2><p>${esc(s.desc)}</p>
+ ${s.seasons?`<h3>Temporadas</h3><div class="btns">${s.seasons.map((x,j)=>`<button class="btn ${j===season?'on':''}" onclick="season=${j};render()">${x[0]} · ${x[1]}</button>`).join("")}</div>`:""}
+ <div class="btns"><button class="btn ${isFav?'on':''}" onclick="toggleFav()">${isFav?'★ En Favoritos':'☆ Guardar en Favoritos'}</button>
+ <button class="btn" onclick="openIdx=-1;render()">← Volver</button></div>
+ <p class="note">Se reproduce aquí dentro. Si va lento, baja la calidad en el reproductor (⚙️) a 360p o 240p.</p>`}
+function toggleFav(){const s=STORIES[openIdx];let f=favs();f=f.includes(s.id)?f.filter(x=>x!==s.id):[...f,s.id];setFavs(f);render()}
+render();
+</script></body></html>
